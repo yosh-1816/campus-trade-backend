@@ -1,0 +1,51 @@
+:root {
+  --el-color-primary: #ffc107;
+  --el-color-primary-light-3: #ffcf4f;
+  --el-color-primary-light-5: #ffdd80;
+  --el-color-primary-light-7: #ffe9ad;
+  --el-color-primary-light-8: #fff3cf;
+  --el-color-primary-light-9: #fffae8;
+  --el-color-primary-dark-2: #e5a800;
+  --el-border-radius-base: 8px;
+  --el-border-radius-small: 6px;
+  --el-font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--el-font-family);
+  -webkit-font-smoothing: antialiased;
+}
+
+.el-card {
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 2px 16px rgba(17, 24, 39, 0.06);
+  transition: box-shadow .25s ease, transform .25s ease;
+}
+
+.el-button { font-weight: 500; }
+
+/* 明黄底配白字对比度不足，实心主按钮改用深色文字 */
+.el-button--primary:not(.is-plain):not(.is-text):not(.is-link),
+.el-button--warning:not(.is-plain):not(.is-text):not(.is-link) {
+  color: #422f00;
+}
+.el-button--primary:not(.is-plain):hover,
+.el-button--warning:not(.is-plain):hover {
+  color: #422f00;
+}
+
+.el-table th.el-table__cell {
+  background: #fffdf5 !important;
+  color: #475569;
+  font-weight: 600;
+}
+
+.el-table .el-table__row:hover > td.el-table__cell {
+  background: #fffdf7 !important;
+}
+
+.el-tag { border-radius: 6px; }
